@@ -1,0 +1,42 @@
+:root{
+    --wrld_r: 0;
+}
+@font-face {
+    font-family: lpd;
+    src: url("Lurple's Delight X2.ttf");
+}
+* {
+    margin: 0;
+    padding: 0;
+    font-family:lpd;
+}
+p{
+    color: white;
+}
+body {
+    overflow: hidden;
+    user-select: none;
+    background-color: black;
+}
+#world{
+    display: grid;
+    grid-template-columns: repeat(var(--wrld_r), max-content);
+    width: max-content;
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+}
+#inventory{
+    right: -80px;
+    position: absolute;
+    display: flex;
+}
+#inventory *{
+    display: flex;
+    flex-direction: column;
+}
+#amounts{
+    color: rgb(218, 218, 218);
+}
